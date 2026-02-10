@@ -8,6 +8,10 @@ import CloseIcon from "./icons/Close";
 
 const NAV_ITEMS = [
   {
+    label: "Sales Dashboard",
+    href: "/dashboard/sales",
+  },
+  {
     label: "Member List",
     href: "/dashboard",
   },
